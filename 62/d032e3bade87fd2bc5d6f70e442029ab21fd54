@@ -1,0 +1,43 @@
+tests/test_mirror.py
+  s_a2cc17d9bf1186::t_a29c5f6d2f3ca5 1-663
+VALIDATION.md
+  s_a2cc17d9bf1186::t_23028df5fe6617 1-17
+mirror.py
+  s_a2cc17d9bf1186::t_4cecc6b511aba5 1-755
+tests/test_interactive_flow.py
+  s_a2cc17d9bf1186::t_dd8587057ae591 1-232
+template_settings.py
+  s_a2cc17d9bf1186::t_3e2bea43cd8ee1 1-317
+tests/test_gitlab_hosts.py
+  s_a2cc17d9bf1186::t_91349b9a591d57 1-122
+tests/test_setup_wizard.py
+  s_a2cc17d9bf1186::t_69ab43b6613308 1-132
+README.md
+  s_a2cc17d9bf1186::t_cbf29ce341a890 1-211
+.gitlab-ci.example.yml
+  s_a2cc17d9bf1186::t_55a755b253f7b8 1-46
+tests/test_template_settings.py
+  s_a2cc17d9bf1186::t_8015602cdf113f 1-263
+snyk_gitlab_mirror.py
+  s_a2cc17d9bf1186::t_67efaeb8147cf1 1-1347
+.gitignore
+  s_a2cc17d9bf1186::t_d7a54eab25adb5 1-6
+setup_wizard.py
+  s_a2cc17d9bf1186::t_6cc20ddc439406 1-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "62d032e3bade87fd2bc5d6f70e442029ab21fd54",
+  "prompts": {},
+  "sessions": {
+    "s_a2cc17d9bf1186": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c8a18528-9a58-4539-babf-2950e050b83a",
+        "model": "unknown"
+      },
+      "human_author": "Abhay Kumar <abhay2510kr@gmail.com>"
+    }
+  }
+}
