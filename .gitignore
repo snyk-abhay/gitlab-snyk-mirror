@@ -1,0 +1,6 @@
+.mirror-state/
+mirror-plan.json
+__pycache__/
+*.pyc
+.env
+.env.*
